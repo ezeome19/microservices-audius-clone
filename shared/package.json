@@ -10,7 +10,7 @@
     "author": "",
     "license": "ISC",
     "dependencies": {
-        "@audius/sdk": "^2.0.0",
+        "@audius/sdk": "^17.0.0",
         "axios": "^1.13.2",
         "express-rate-limit": "^8.2.1",
         "ioredis": "^5.3.2",

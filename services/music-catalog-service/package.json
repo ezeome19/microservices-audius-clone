@@ -12,7 +12,6 @@
     "author": "",
     "license": "ISC",
     "dependencies": {
-        "@audius/sdk": "^11.3.0",
         "@aws-sdk/client-s3": "^3.679.0",
         "@spotify-backend/shared": "workspace:*",
         "compression": "^1.8.1",

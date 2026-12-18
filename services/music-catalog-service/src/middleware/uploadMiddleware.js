@@ -98,7 +98,8 @@ const validateFileContent = (fieldName, allowedTypes) => {
         }
 
         try {
-            const type = await fileType.fromBuffer(file.buffer);
+            const parseBuffer = fileType.fromBuffer || fileType.fileTypeFromBuffer;
+            const type = await parseBuffer(file.buffer);
 
             if (!type || !allowedTypes.includes(type.mime)) {
                 return res.status(400).json({
